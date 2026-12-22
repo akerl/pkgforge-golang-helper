@@ -8,8 +8,8 @@ enable-all-rules = true
 [rule.unhandled-error]
 arguments = [
   '^os\.(CreateTemp|WriteFile|Chmod)$',
-  '^fmt\.Print',
-  'myFunction',
+  '^fmt\.Print.*',
+  '^fmt\.Fprint.*',
   '^net\.',
   '^(bytes\.Buffer|string\.Writer)\.Write(Byte|Rune|String)?$',
 ]
