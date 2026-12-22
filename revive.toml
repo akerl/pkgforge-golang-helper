@@ -5,3 +5,16 @@ errorCode = 1
 warningCode = 1
 enable-all-rules = true
 
+[rule.unhandled-error]
+arguments = [
+  '^os\.(CreateTemp|WriteFile|Chmod)$',
+  '^fmt\.Print',
+  'myFunction',
+  '^net\.',
+  '^(bytes\.Buffer|string\.Writer)\.Write(Byte|Rune|String)?$',
+]
+
+[rule.add-constant]
+arguments = [
+  { max-lit-count = "3", allow-strs = "\"\"", allow-ints = "0,1,2", allow-floats = "0.0,0.,1.0,1.,2.0,2.", ignore-funcs = "os\\.*,fmt\\.Println,make" },
+]
