@@ -11,7 +11,7 @@ arguments = [
   '^fmt\.Print.*',
   '^fmt\.Fprint.*',
   '^net\.',
-  '^(bytes\.Buffer|string\.Writer)\.Write(Byte|Rune|String)?$',
+  '^(bytes\.Buffer|string\.Writer|strings\.Builder)\.Write(Byte|Rune|String)?$',
 ]
 
 [rule.add-constant]
